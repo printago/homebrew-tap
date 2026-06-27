@@ -1,6 +1,6 @@
 # Printago Homebrew tap
 
-Homebrew tap for the [Printago CLI](https://docs.printago.io/docs/advanced/cli-and-ai-agents) — a command-line client for the [Printago](https://printago.io) 3D print management API.
+Homebrew tap for the [Printago CLI](https://docs.printago.io/docs/api/cli) — a command-line client for the [Printago](https://printago.io) 3D print management API.
 
 ## Install
 
